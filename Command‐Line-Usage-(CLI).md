@@ -4,8 +4,8 @@ The general syntax is:
 `executable <command> [options] [arguments...]`
 
 The name of the `executable` will vary based on the implementation:
-* **Rust**: `g3fc-rust` or `g3fc-rust.exe`
-* **C#**: `G3FC.exe` (or run with `dotnet G3FC.dll`)
+* **Rust**: `g3fc_rust` (linux) or `g3fc_rust.exe`
+* **C#**: `g3fc.exe` (or run with `dotnet G3FC.dll`)
 * **Python**: `python g3fc.py`
 * **Go**: `g3fc-go` or `g3fc-go.exe`
 
