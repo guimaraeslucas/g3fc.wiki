@@ -1,5 +1,3 @@
-# G3FC Wiki Home
-
 Welcome to the official Wiki for the G3 File Container (G3FC) project. Here you will find everything you need to use, understand, and implement the G3FC format.
 
 ***
