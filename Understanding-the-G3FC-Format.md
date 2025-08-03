@@ -68,5 +68,3 @@ This page is only a summary. For a definitive, byte-by-byte breakdown of the for
 * [**[TXT Specification](https://g3pix.com.br/g3fc/g3fc_file_format_specification.txt)**](https://g3pix.com.br/g3fc/g3fc_file_format_specification.txt)
 
 ***
-
-### [[Home]] < Previous | Next > [[Visualizing the G3FC Structure]]
